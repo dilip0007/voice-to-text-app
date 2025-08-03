@@ -1,0 +1,44 @@
+# Voice to Text Application
+
+A web application that converts voice to text in real-time using the Web Speech API.
+
+## Features
+
+- Real-time speech recognition
+- Multiple language support
+- Download transcripts as text files
+- Copy transcripts to clipboard
+- Responsive design
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Web Speech API
+- Docker
+- Kubernetes
+- Helm
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- Docker
+- Kubernetes cluster
+- Helm
+
+### Installation
+
+1. Clone the repository
+2. Build the Docker image
+3. Deploy to Kubernetes using Helm
+
+## Deployment
+
+The application is automatically deployed to Kubernetes using GitHub Actions CI/CD pipeline.
+
+## License
+
+This project is licensed under the MIT License.
